@@ -49,5 +49,4 @@ HTML5 · CSS3 · Vanilla JavaScript
 
 ## Licence
 
-All rights reserved. Replace this line with a licence of your choice, for
-example MIT.
+All rights reserved. Apache 2.0
